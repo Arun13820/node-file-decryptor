@@ -1,0 +1,61 @@
+Date,Time,Type,Label,Data
+10-07-2024,07:22:54 AM,Info ℹ️ ,FileName,10072024072254AM_f1I319CYE0LivUP9-s5jLM
+10-07-2024,07:22:54 AM,Info ℹ️ ,TimeStamp,1720610574157
+10-07-2024,07:22:54 AM,Info ℹ️ ,DeviceId,iPhone16,1
+10-07-2024,07:22:54 AM,Info ℹ️ ,MAC Address,02:00:00:00:00:00
+10-07-2024,07:22:54 AM,Info ℹ️ ,Brand,Apple
+10-07-2024,07:22:54 AM,Info ℹ️ ,Device Name,iPhone
+10-07-2024,07:22:54 AM,Info ℹ️ ,Version,7.05
+10-07-2024,07:22:54 AM,Info ℹ️ ,Operating System,iOS
+10-07-2024,07:22:54 AM,Info ℹ️ ,Manufacturer,Apple
+10-07-2024,07:22:54 AM,Info ℹ️ ,Environment,
+10-07-2024,07:22:54 AM,Function 🧬 ,Login constructor,{path: src/containers/login/Login.tsx}
+10-07-2024,07:22:54 AM,Function 🧬 ,checkredirection,{path: src/containers/login/Login.tsx}
+10-07-2024,07:22:54 AM,Function 🧬 ,Login Render,{path: src/containers/login/Login.tsx}
+10-07-2024,07:22:54 AM,Function 🧬 ,Login componentDidMount,{path: src/containers/login/Login.tsx}
+10-07-2024,07:22:54 AM,Navigation 🧭 ,,"{""key"":""Login-3e5go9Sgkmouj6jJQHki7"",""name"":""Login""}"
+10-07-2024,07:22:54 AM,Function 🧬 ,Login Render,{path: src/containers/login/Login.tsx}
+10-07-2024,07:22:54 AM,Function 🧬 ,checkBiometricSectupCompleted,{path: src/containers/login/Login.tsx}
+10-07-2024,07:22:54 AM,Function 🧬 ,Login Render,{path: src/containers/login/Login.tsx}
+10-07-2024,07:22:54 AM,Function 🧬 ,Login Render,{path: src/containers/login/Login.tsx}
+10-07-2024,07:22:54 AM,Function 🧬 ,useEffect,{path: src/containers/parentcontainer/ParentContainer.js}
+10-07-2024,07:22:54 AM,Function 🧬 ,calculateTimeGap,{path: src/containers/login/Login.tsx}
+10-07-2024,07:22:54 AM,Function 🧬 ,isBiometricAvailable,{path: src/containers/login/Login.tsx}
+10-07-2024,07:22:54 AM,Function 🧬 ,calculateTimeGap,{path: src/containers/login/Login.tsx}
+10-07-2024,07:22:54 AM,Function 🧬 ,init_Biometric,{path: src/containers/login/Login.tsx}
+10-07-2024,07:22:54 AM,API-Request 🚀 ,,"{""method"":""get"",""url"":""/api/MobileUser/GetAppVersions?platformId=2&buildversion=7.05 "",""headers"":{""Accept"":""application/json, text/plain, */*"",""Content-Type"":""application/json"",""Authorization"":""******""},""status"":200,""response"":{""data"":{""IsUpdateAvailable"":false,""isMandatory"":false,""VersionName"":null,""ReleaseDescription"":null},""statusCode"":200,""status"":false,""message"":""OK"",""pagination"":{""TotalPages"":0,""CurrentPage"":0,""PageSize"":0}},""responseTime"":""288ms"",""requestStartedAt"":1720610574173,""requestEndedAt"":1720610574464}"
+10-07-2024,07:22:54 AM,Function 🧬 ,checkIOSBIOMETRICAvailablity,{path: src/containers/parentcontainer/ParentContainer.js}
+10-07-2024,07:22:54 AM,Function 🧬 ,checkIsIOSBiometricActive,{path: src/containers/parentcontainer/ParentContainer.js}
+10-07-2024,07:22:57 AM,Function 🧬 ,invalidBioMetricAttempt,{path: src/containers/login/Login.tsx}
+10-07-2024,07:22:57 AM,Function 🧬 ,Login Render,{path: src/containers/login/Login.tsx}
+10-07-2024,07:22:57 AM,API-Request 🚀 ,,"{""method"":""post"",""url"":""/api/MobileUser/InvalidBiometricLoginAttempts"",""data"":""{\""Token\"":\""eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VyTmFtZSI6IlRyb3kgRm9yZCIsInVzZXJFbWFpbCI6InRmb3JkanJAa25pZ2h0cy51Y2YuZWR1IiwidXNlcklkIjoiNTI5MjMiLCJjb21wYW55TmFtZSI6IlRyb3kgRm9yZCIsImxvZ2luVHlwZVRva2VuIjoiQm40ZExXbkRuZnZENzJ3OFdtZlIiLCJzY2hvb2xNZW1iZXJQZXJtaXNzaW9uc1R5cGUiOiIiLCJpc1ByaW1hcnkiOiJUcnVlIiwibGFuZ3VhZ2VJZCI6IjYiLCJkYXRlRm9ybWF0IjoiIiwiSXNSZXN0cmljdGVkVHJhZGVtYXJrIjoiRmFsc2UiLCJJc0NvbXBhc3MiOiJGYWxzZSIsIm5iZiI6MTcyMDU3MjA2OCwiZXhwIjoxNzIwNTc5MjY4LCJpYXQiOjE3MjA1NzIwNjgsImNvbXBhbnlJZCI6IjQzMzIxIiwidXNlclBlcm1pc3Npb25UeXBlIjoiMTYiLCJ1c2VyVHlwZSI6IjUifQ.FH2F1zfkeN8qMiqMoSBcpVTGWK6RH41bIFSAuIAb-48\"",\""RefreshToken\"":\""eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJuYmYiOjE3MjA1NzIwNjgsImV4cCI6MTcyMDY1ODQ2OCwiaWF0IjoxNzIwNTcyMDY4fQ.W_p3W0PcbjoV8DTy9cfw1_YB5NXrRQU6vyb7ETsQvTg\"",\""CompanyId\"":\""43321\"",\""UserType\"":\""5\"",\""DeviceId\"":\""8136A1CB-49D6-4DC3-A947-F55C65129D85\"",\""DeviceType\"":\""ios\""}"",""headers"":{""Accept"":""application/json, text/plain, */*"",""Content-Type"":""application/json"",""Authorization"":""******""},""status"":200,""response"":{""Data"":null,""Message"":null,""Status"":200,""RequestStatus"":0},""responseTime"":""78ms"",""requestStartedAt"":1720610577333,""requestEndedAt"":1720610577420}"
+10-07-2024,07:22:57 AM,Function 🧬 ,Login Render,{path: src/containers/login/Login.tsx}
+10-07-2024,07:22:57 AM,Function 🧬 ,Login Render,{path: src/containers/login/Login.tsx}
+Date,Time,Type,Label,Data
+10-07-2024,07:23:03 AM,Info ℹ️ ,FileName,10072024072254AM_f1I319CYE0LivUP9-s5jLM
+10-07-2024,07:23:03 AM,Info ℹ️ ,TimeStamp,1720610583476
+10-07-2024,07:23:03 AM,Info ℹ️ ,DeviceId,iPhone16,1
+10-07-2024,07:23:03 AM,Info ℹ️ ,MAC Address,02:00:00:00:00:00
+10-07-2024,07:23:03 AM,Info ℹ️ ,Brand,Apple
+10-07-2024,07:23:03 AM,Info ℹ️ ,Device Name,iPhone
+10-07-2024,07:23:03 AM,Info ℹ️ ,Version,7.05
+10-07-2024,07:23:03 AM,Info ℹ️ ,Operating System,iOS
+10-07-2024,07:23:03 AM,Info ℹ️ ,Manufacturer,Apple
+10-07-2024,07:23:03 AM,Info ℹ️ ,Environment,
+10-07-2024,07:23:03 AM,Function 🧬 ,Login constructor,{path: src/containers/login/Login.tsx}
+10-07-2024,07:23:03 AM,Function 🧬 ,checkredirection,{path: src/containers/login/Login.tsx}
+10-07-2024,07:23:03 AM,Function 🧬 ,Login Render,{path: src/containers/login/Login.tsx}
+10-07-2024,07:23:03 AM,Function 🧬 ,Login componentDidMount,{path: src/containers/login/Login.tsx}
+10-07-2024,07:23:03 AM,Navigation 🧭 ,,"{""key"":""Login-719dvdccMKMvesTCkndcn"",""name"":""Login""}"
+10-07-2024,07:23:03 AM,Function 🧬 ,Login Render,{path: src/containers/login/Login.tsx}
+10-07-2024,07:23:03 AM,Function 🧬 ,checkBiometricSectupCompleted,{path: src/containers/login/Login.tsx}
+10-07-2024,07:23:03 AM,Function 🧬 ,Login Render,{path: src/containers/login/Login.tsx}
+10-07-2024,07:23:03 AM,Function 🧬 ,Login Render,{path: src/containers/login/Login.tsx}
+10-07-2024,07:23:03 AM,Function 🧬 ,useEffect,{path: src/containers/parentcontainer/ParentContainer.js}
+10-07-2024,07:23:03 AM,Function 🧬 ,calculateTimeGap,{path: src/containers/login/Login.tsx}
+10-07-2024,07:23:03 AM,Function 🧬 ,Login Render,{path: src/containers/login/Login.tsx}
+10-07-2024,07:23:03 AM,Function 🧬 ,isBiometricAvailable,{path: src/containers/login/Login.tsx}
+10-07-2024,07:23:03 AM,Function 🧬 ,calculateTimeGap,{path: src/containers/login/Login.tsx}
+10-07-2024,07:23:03 AM,API-Request 🚀 ,,"{""method"":""get"",""url"":""/api/MobileUser/GetAppVersions?platformId=2&buildversion=7.05 "",""headers"":{""Accept"":""application/json, text/plain, */*"",""Content-Type"":""application/json"",""Authorization"":""******""},""status"":200,""response"":{""data"":{""IsUpdateAvailable"":false,""isMandatory"":false,""VersionName"":null,""ReleaseDescription"":null},""statusCode"":200,""status"":false,""message"":""OK"",""pagination"":{""TotalPages"":0,""CurrentPage"":0,""PageSize"":0}},""responseTime"":""208ms"",""requestStartedAt"":1720610583485,""requestEndedAt"":1720610583695}"
+10-07-2024,07:23:04 AM,Function 🧬 ,checkIOSBIOMETRICAvailablity,{path: src/containers/parentcontainer/ParentContainer.js}
+10-07-2024,07:23:04 AM,Function 🧬 ,checkIsIOSBiometricActive,{path: src/containers/parentcontainer/ParentContainer.js}

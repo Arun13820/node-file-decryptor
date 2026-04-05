@@ -1,0 +1,16 @@
+{
+  "name": "node-script",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "decrypt": "node decrypt.js"
+  },
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "crypto-js": "^4.1.1",
+    "jsencrypt": "^3.3.2",
+    "nodejs-jsencrypt": "^3.0.0-rc.1"
+  }
+}
